@@ -257,14 +257,14 @@
     },
     {
       "type": "selector",
-      "tag": "🇧🇷 巴西",
+      "tag": "🇹🇷 土耳其",
       "outbounds": [
-        "🇧🇷 巴西 - 自动"
+        "🇹🇷 土耳其 - 自动"
       ]
     },
     {
       "type": "urltest",
-      "tag": "🇧🇷 巴西 - 自动",
+      "tag": "🇹🇷 土耳其 - 自动",
       "outbounds": [],
       "interval": "5m"
     },
@@ -278,6 +278,19 @@
     {
       "type": "urltest",
       "tag": "🇻🇳 越南 - 自动",
+      "outbounds": [],
+      "interval": "5m"
+    },
+    {
+      "type": "selector",
+      "tag": "🇲🇾 马来西亚",
+      "outbounds": [
+        "🇲🇾 马来西亚 - 自动"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "🇲🇾 马来西亚 - 自动",
       "outbounds": [],
       "interval": "5m"
     },
