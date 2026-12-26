@@ -231,19 +231,6 @@
     },
     {
       "type": "selector",
-      "tag": "🇷🇺 俄罗斯",
-      "outbounds": [
-        "🇷🇺 俄罗斯 - 自动"
-      ]
-    },
-    {
-      "type": "urltest",
-      "tag": "🇷🇺 俄罗斯 - 自动",
-      "outbounds": [],
-      "interval": "5m"
-    },
-    {
-      "type": "selector",
       "tag": "🇦🇺 澳大利亚",
       "outbounds": [
         "🇦🇺 澳大利亚 - 自动"
@@ -265,6 +252,19 @@
     {
       "type": "urltest",
       "tag": "🇨🇦 加拿大 - 自动",
+      "outbounds": [],
+      "interval": "5m"
+    },
+    {
+      "type": "selector",
+      "tag": "🇹🇷 土耳其",
+      "outbounds": [
+        "🇹🇷 土耳其 - 自动"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "🇹🇷 土耳其 - 自动",
       "outbounds": [],
       "interval": "5m"
     },
@@ -304,19 +304,6 @@
     {
       "type": "urltest",
       "tag": "🇲🇽 墨西哥 - 自动",
-      "outbounds": [],
-      "interval": "5m"
-    },
-    {
-      "type": "selector",
-      "tag": "🇵🇭 菲律宾",
-      "outbounds": [
-        "🇵🇭 菲律宾 - 自动"
-      ]
-    },
-    {
-      "type": "urltest",
-      "tag": "🇵🇭 菲律宾 - 自动",
       "outbounds": [],
       "interval": "5m"
     },
